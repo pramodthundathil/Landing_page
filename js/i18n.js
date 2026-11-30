@@ -10,7 +10,7 @@ window.I18N = {
     _name: "മലയാളം",
     _locale: "ml_IN",
     "meta.title": "Profit — ജിം മാനേജ്‌മെന്റ് സോഫ്റ്റ്‌വെയർ | അംഗങ്ങൾ, ഫീസ്, ബയോമെട്രിക് ആക്സസ് ഒരു ആപ്പിൽ",
-    "meta.desc": "Profit — കേരളത്തിലെയും ഇന്ത്യയിലെയും ജിമ്മുകൾക്കുള്ള സമ്പൂർണ്ണ ജിം മാനേജ്‌മെന്റ് ആപ്പ്. മെമ്പർഷിപ്പ്, ഫീസ് റിമൈൻഡർ, WhatsApp അലേർട്ടുകൾ, Hikvision ബയോമെട്രിക് ആക്സസ്, QR എൻട്രി, ലീഡ് CRM, ട്രെയിനർ കോച്ചിംഗ്, മൾട്ടി-ബ്രാഞ്ച് റിപ്പോർട്ടുകൾ.",
+    "meta.desc": "Profit — ലോകമെമ്പാടുമുള്ള ജിമ്മുകൾക്കും ഫിറ്റ്നസ് സെന്ററുകൾക്കുമുള്ള സമ്പൂർണ്ണ ജിം മാനേജ്‌മെന്റ് ആപ്പ്. മെമ്പർഷിപ്പ്, ഫീസ് റിമൈൻഡർ, WhatsApp അലേർട്ടുകൾ, Hikvision ബയോമെട്രിക് ആക്സസ്, QR എൻട്രി, ലീഡ് CRM, ട്രെയിനർ കോച്ചിംഗ്, മൾട്ടി-ബ്രാഞ്ച് റിപ്പോർട്ടുകൾ.",
     marquee: ["ഫീസ് റിമൈൻഡർ", "ബയോമെട്രിക് ഹാജർ", "QR എൻട്രി", "WhatsApp അലേർട്ട്", "ലീഡ് CRM", "ഫുഡ് ലോഗ്", "മൾട്ടി-ബ്രാഞ്ച്", "ഓഫറുകൾ & കൂപ്പണുകൾ", "സ്റ്റാഫ് റോളുകൾ", "റിപ്പോർട്ടുകൾ"],
     feed: [
       ["i-finger", "അഖിൽ ചെക്ക്-ഇൻ ചെയ്തു", "ഇപ്പോൾ"],
@@ -30,8 +30,8 @@ window.I18N = {
   en: {
     _name: "English",
     _locale: "en_IN",
-    "meta.title": "Profit — Gym Management Software for India | Members, Fees & Biometric Access in One App",
-    "meta.desc": "Profit is all-in-one gym management software for Indian gyms. Memberships, automatic fee reminders, WhatsApp alerts, Hikvision biometric access, QR entry, lead CRM, trainer coaching and multi-branch reports.",
+    "meta.title": "Profit — Gym Management Software | Members, Fees & Biometric Access in One App",
+    "meta.desc": "Profit is all-in-one gym management software for gyms and fitness centres worldwide. Memberships, automatic fee reminders, WhatsApp alerts, Hikvision biometric access, QR entry, lead CRM, trainer coaching and multi-branch reports.",
     marquee: ["Fee reminders", "Biometric attendance", "QR entry", "WhatsApp alerts", "Lead CRM", "Food logging", "Multi-branch", "Offers & coupons", "Staff roles", "Reports"],
     feed: [
       ["i-finger", "Akhil checked in", "now"],
@@ -54,7 +54,7 @@ window.I18N = {
     "nav.faq": "FAQ",
     "nav.cta": "Free demo",
 
-    "hero.badge": "Built for Indian gyms",
+    "hero.badge": "Run smarter. Grow faster.",
     "hero.title": "Your entire gym,<br><span class=\"gold\">in one app.</span>",
     "hero.sub": "Members, fees, attendance, trainers and leads — all in one place. Say goodbye to paper registers and missed payments.",
     "hero.cta1": "Get a free demo",
@@ -203,7 +203,9 @@ window.I18N = {
     "form.submit": "Book my free demo",
     "form.note": "Your details are safe. We never send spam.",
 
-    "foot.tag": "Smart gym management software for Indian gyms.",
+    "foot.privacy": "Privacy Policy",
+    "foot.terms": "Terms & Conditions",
+    "foot.tag": "Smart software to run and grow your gym.",
     "foot.rights": "All rights reserved."
   },
 
@@ -212,7 +214,7 @@ window.I18N = {
     _name: "हिन्दी",
     _locale: "hi_IN",
     "meta.title": "Profit — जिम मैनेजमेंट सॉफ्टवेयर | मेंबर, फीस और बायोमेट्रिक एक्सेस एक ऐप में",
-    "meta.desc": "Profit भारतीय जिम के लिए संपूर्ण जिम मैनेजमेंट सॉफ्टवेयर है। मेंबरशिप, ऑटोमैटिक फीस रिमाइंडर, WhatsApp अलर्ट, Hikvision बायोमेट्रिक एक्सेस, QR एंट्री, लीड CRM, ट्रेनर कोचिंग और मल्टी-ब्रांच रिपोर्ट।",
+    "meta.desc": "Profit दुनिया भर के जिम और फ़िटनेस सेंटर के लिए संपूर्ण जिम मैनेजमेंट सॉफ्टवेयर है। मेंबरशिप, ऑटोमैटिक फीस रिमाइंडर, WhatsApp अलर्ट, Hikvision बायोमेट्रिक एक्सेस, QR एंट्री, लीड CRM, ट्रेनर कोचिंग और मल्टी-ब्रांच रिपोर्ट।",
     marquee: ["फीस रिमाइंडर", "बायोमेट्रिक हाज़िरी", "QR एंट्री", "WhatsApp अलर्ट", "लीड CRM", "फूड लॉग", "मल्टी-ब्रांच", "ऑफर और कूपन", "स्टाफ रोल", "रिपोर्ट"],
     feed: [
       ["i-finger", "अखिल ने चेक-इन किया", "अभी"],
@@ -235,7 +237,7 @@ window.I18N = {
     "nav.faq": "सवाल",
     "nav.cta": "फ्री डेमो",
 
-    "hero.badge": "भारतीय जिम के लिए बनाया गया",
+    "hero.badge": "स्मार्ट तरीके से चलाएँ। तेज़ी से बढ़ें।",
     "hero.title": "आपका पूरा जिम,<br><span class=\"gold\">एक ही ऐप में।</span>",
     "hero.sub": "मेंबर, फीस, हाज़िरी, ट्रेनर और लीड — सब एक जगह। पेपर रजिस्टर और छूटी हुई फीस को अलविदा कहें।",
     "hero.cta1": "फ्री डेमो पाएँ",
@@ -384,7 +386,9 @@ window.I18N = {
     "form.submit": "फ्री डेमो बुक करें",
     "form.note": "आपकी जानकारी सुरक्षित है। हम स्पैम नहीं भेजते।",
 
-    "foot.tag": "भारतीय जिम के लिए स्मार्ट जिम मैनेजमेंट सॉफ्टवेयर।",
+    "foot.privacy": "गोपनीयता नीति",
+    "foot.terms": "नियम और शर्तें",
+    "foot.tag": "आपका जिम चलाने और बढ़ाने के लिए स्मार्ट जिम मैनेजमेंट सॉफ्टवेयर।",
     "foot.rights": "सर्वाधिकार सुरक्षित।"
   },
 
@@ -393,7 +397,7 @@ window.I18N = {
     _name: "தமிழ்",
     _locale: "ta_IN",
     "meta.title": "Profit — ஜிம் மேலாண்மை மென்பொருள் | உறுப்பினர்கள், கட்டணம், பயோமெட்ரிக் அணுகல் ஒரே ஆப்பில்",
-    "meta.desc": "Profit — இந்திய ஜிம்களுக்கான முழுமையான ஜிம் மேலாண்மை மென்பொருள். உறுப்பினர் சேர்க்கை, தானியங்கி கட்டண நினைவூட்டல், WhatsApp அலர்ட், Hikvision பயோமெட்ரிக் அணுகல், QR நுழைவு, லீட் CRM, பயிற்சியாளர் கோச்சிங், பல கிளை அறிக்கைகள்.",
+    "meta.desc": "Profit — உலகெங்கும் உள்ள ஜிம்கள் மற்றும் ஃபிட்னஸ் மையங்களுக்கான முழுமையான ஜிம் மேலாண்மை மென்பொருள். உறுப்பினர் சேர்க்கை, தானியங்கி கட்டண நினைவூட்டல், WhatsApp அலர்ட், Hikvision பயோமெட்ரிக் அணுகல், QR நுழைவு, லீட் CRM, பயிற்சியாளர் கோச்சிங், பல கிளை அறிக்கைகள்.",
     marquee: ["கட்டண நினைவூட்டல்", "பயோமெட்ரிக் வருகை", "QR நுழைவு", "WhatsApp அலர்ட்", "லீட் CRM", "உணவு பதிவு", "பல கிளைகள்", "ஆஃபர்கள் & கூப்பன்கள்", "ஊழியர் பொறுப்புகள்", "அறிக்கைகள்"],
     feed: [
       ["i-finger", "அகில் செக்-இன் செய்தார்", "இப்போது"],
@@ -416,7 +420,7 @@ window.I18N = {
     "nav.faq": "கேள்விகள்",
     "nav.cta": "இலவச டெமோ",
 
-    "hero.badge": "இந்திய ஜிம்களுக்காக உருவாக்கப்பட்டது",
+    "hero.badge": "ஸ்மார்ட்டாக நடத்துங்கள். வேகமாக வளருங்கள்.",
     "hero.title": "உங்கள் முழு ஜிம்,<br><span class=\"gold\">ஒரே ஆப்பில்.</span>",
     "hero.sub": "உறுப்பினர்கள், கட்டணம், வருகை, பயிற்சியாளர்கள், லீட்கள் — அனைத்தும் ஒரே இடத்தில். காகிதப் பதிவேடுகளுக்கும் தவறிய கட்டணங்களுக்கும் விடை கொடுங்கள்.",
     "hero.cta1": "இலவச டெமோ பெறுங்கள்",
@@ -565,7 +569,9 @@ window.I18N = {
     "form.submit": "இலவச டெமோ முன்பதிவு",
     "form.note": "உங்கள் விவரங்கள் பாதுகாப்பானவை. நாங்கள் ஸ்பேம் அனுப்ப மாட்டோம்.",
 
-    "foot.tag": "இந்திய ஜிம்களுக்கான ஸ்மார்ட் ஜிம் மேலாண்மை மென்பொருள்.",
+    "foot.privacy": "தனியுரிமைக் கொள்கை",
+    "foot.terms": "விதிமுறைகள் & நிபந்தனைகள்",
+    "foot.tag": "உங்கள் ஜிம்மை நடத்தி வளர்க்க ஸ்மார்ட் ஜிம் மேலாண்மை மென்பொருள்.",
     "foot.rights": "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
   }
 };
