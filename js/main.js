@@ -6,9 +6,10 @@
 
   /* ---------- CONFIG: fill these in before going live ---------- */
   var CONTACT = {
-    whatsapp: "",   // e.g. "919876543210" (country code + number, digits only)
-    email: "",      // e.g. "sales@byteboot.in"
-    endpoint: ""    // optional: URL that accepts a JSON POST of the demo form
+    // Profit Django app: saves each request as a lead in the super admin Gym CRM
+    // (Sales → Gym CRM, source "Website"). Change the host if the backend moves.
+    endpoint: "https://profit.byteboot.in/website/demo-request/",
+    whatsapp: ""    // optional, e.g. "919876543210": also opens a WhatsApp chat after a successful request
   };
   var LANGS = ["ml", "en", "hi", "ta"];
   var DEFAULT_LANG = "ml";
@@ -125,6 +126,31 @@
   } else {
     document.documentElement.classList.add("no-js");
   }
+
+  /* ================= Web console screenshot tabs ================= */
+  var shotTabs = $$(".shots__tab");
+  function selectShot(tab, focus) {
+    shotTabs.forEach(function (b) {
+      var on = b === tab;
+      b.setAttribute("aria-selected", String(on));
+      b.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(b.getAttribute("aria-controls"));
+      panel.hidden = !on;
+      panel.classList.toggle("is-active", on);
+    });
+    var n = tab.id.split("-").pop();
+    $$(".shots__cap [data-shot]").forEach(function (s) { s.hidden = s.dataset.shot !== n; });
+    if (focus) tab.focus();
+  }
+  shotTabs.forEach(function (b, i) {
+    b.addEventListener("click", function () { selectShot(b); });
+    b.addEventListener("keydown", function (e) {
+      var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      selectShot(shotTabs[(i + d + shotTabs.length) % shotTabs.length], true);
+    });
+  });
 
   /* ================= Marquee ================= */
   function buildMarquee() {
@@ -255,8 +281,7 @@
       gym: fe.gym.value.trim(),
       phone: fe.phone.value.trim(),
       city: fe.city.value.trim(),
-      lang: current,
-      source: "Website"
+      lang: current
     };
     var phoneOk = /^[0-9+\s-]{10,15}$/.test(data.phone) && data.phone.replace(/\D/g, "").length >= 10;
     fe.name.classList.toggle("is-invalid", !data.name);
@@ -267,22 +292,28 @@
       return;
     }
 
-    var msg = t("form.msg") + "\n\n" +
-      "Name: " + data.name + "\nGym: " + data.gym + "\nPhone: " + data.phone + (data.city ? "\nCity: " + data.city : "");
+    data.website = fe.website.value; // honeypot, empty for real visitors
 
-    if (CONTACT.endpoint) {
-      fetch(CONTACT.endpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
-        .catch(function () { /* fall through to manual channels */ });
-    }
-    if (CONTACT.whatsapp) {
-      window.open("https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
-    } else if (CONTACT.email) {
-      location.href = "mailto:" + CONTACT.email + "?subject=" + encodeURIComponent("Profit demo — " + data.gym) + "&body=" + encodeURIComponent(msg);
-    } else if (!CONTACT.endpoint) {
-      console.warn("[Profit] Set CONTACT.whatsapp / email / endpoint in js/main.js to receive demo requests.", data);
-    }
-    note.textContent = t("form.ok"); note.classList.add("is-ok");
-    form.reset();
+    var btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    note.classList.remove("is-ok");
+    note.textContent = "…";
+
+    fetch(CONTACT.endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    }).then(function (res) {
+      if (!res.ok) throw new Error(res.status === 429 ? "rate" : "http");
+      note.textContent = t("form.ok"); note.classList.add("is-ok");
+      if (CONTACT.whatsapp) {
+        var msg = t("form.msg") + "\n\nName: " + data.name + "\nGym: " + data.gym + "\nPhone: " + data.phone + (data.city ? "\nCity: " + data.city : "");
+        window.open("https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+      }
+      form.reset();
+    }).catch(function (err) {
+      note.textContent = t(err && err.message === "rate" ? "form.rate" : "form.fail");
+    }).then(function () { btn.disabled = false; });
   });
 
   /* ================= Boot ================= */

@@ -283,6 +283,49 @@
       </div>
     </section>
 
+    <!-- ================= PRODUCT SCREENS (web console) ================= -->
+    <section class="section" id="screens">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="kicker" data-i18n="shots.kicker">വെബ് കൺസോൾ</span>
+          <h2 data-i18n-html="shots.title">ഫ്രണ്ട് ഡെസ്കിനായി നിർമ്മിച്ചത്.<br><span class="gold">എല്ലാം ഒറ്റനോട്ടത്തിൽ.</span></h2>
+          <p data-i18n="shots.sub">ഡാഷ്ബോർഡ്, അംഗങ്ങളുടെ പ്രൊഫൈൽ, തവണകളായുള്ള ഫീസ് — ഏത് കമ്പ്യൂട്ടറിൽ നിന്നും.</p>
+        </header>
+
+        <div class="shots reveal">
+          <div class="shots__tabs" role="tablist" aria-label="Profit web console screens">
+            <button class="shots__tab" role="tab" id="shot-tab-1" aria-controls="shot-1" aria-selected="true" data-i18n="shots.t1">ഡാഷ്ബോർഡ്</button>
+            <button class="shots__tab" role="tab" id="shot-tab-2" aria-controls="shot-2" aria-selected="false" tabindex="-1" data-i18n="shots.t2">അംഗത്തിന്റെ പ്രൊഫൈൽ</button>
+            <button class="shots__tab" role="tab" id="shot-tab-3" aria-controls="shot-3" aria-selected="false" tabindex="-1" data-i18n="shots.t3">സബ്സ്ക്രിപ്ഷൻ</button>
+          </div>
+
+          <div class="browser">
+            <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>profit.byteboot.in</span></div>
+            <div class="browser__view">
+              <figure class="shot is-active" role="tabpanel" id="shot-1" aria-labelledby="shot-tab-1">
+                <img src="assets/web_images/console-dashboard.jpg" width="1600" height="871" decoding="async"
+                     alt="Profit gym console dashboard showing active members, new registrations, expiring plans, overdue payments and revenue trend">
+              </figure>
+              <figure class="shot" role="tabpanel" id="shot-2" aria-labelledby="shot-tab-2" hidden>
+                <img src="assets/web_images/console-member.jpg" width="1600" height="871" loading="lazy" decoding="async"
+                     alt="Member profile with subscription history, payment instalments and a WhatsApp expiry reminder button">
+              </figure>
+              <figure class="shot" role="tabpanel" id="shot-3" aria-labelledby="shot-tab-3" hidden>
+                <img src="assets/web_images/console-subscription.jpg" width="1600" height="870" loading="lazy" decoding="async"
+                     alt="Subscription details with plan, duration, financial breakdown, amount paid and balance">
+              </figure>
+            </div>
+          </div>
+
+          <p class="shots__cap" aria-live="polite">
+            <span data-shot="1" data-i18n="shots.d1">വരുമാനം, പുതിയ രജിസ്ട്രേഷനുകൾ, കാലാവധി തീരുന്നവർ, ബാക്കി ഫീസ് — ബ്രാഞ്ചും തീയതിയും തിരിച്ച്.</span>
+            <span data-shot="2" data-i18n="shots.d2" hidden>ഓരോ അംഗത്തിന്റെയും പ്ലാൻ, പേയ്‌മെന്റ്, തവണകൾ — ഒറ്റ ടാപ്പിൽ WhatsApp റിമൈൻഡർ.</span>
+            <span data-shot="3" data-i18n="shots.d3" hidden>പ്ലാൻ, ഡിസ്കൗണ്ട്, അടച്ച തുക, ബാക്കി — ഓരോ സബ്സ്ക്രിപ്ഷന്റെയും പൂർണ്ണ ചിത്രം.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= TWO APPS ================= -->
     <section class="section" id="apps">
       <div class="wrap">
@@ -301,6 +344,14 @@
               <li data-i18n="apps.o.l3">ആക്സസ് ഉപകരണങ്ങളുടെ സെറ്റിംഗ്സ്</li>
               <li data-i18n="apps.o.l4">ഓഫറുകൾ, ബാച്ചുകൾ, സ്റ്റാഫ് — എല്ലാം കോൺഫിഗർ ചെയ്യാം</li>
             </ul>
+            <div class="app__shots">
+              <img src="assets/app_images/app-subscriptions.jpg" width="540" height="1169" loading="lazy" decoding="async"
+                   alt="Profit Business App subscriptions list with active, expiring and expired filters">
+              <img src="assets/app_images/app-home.jpg" width="540" height="1169" loading="lazy" decoding="async"
+                   alt="Profit Business App home screen with this month's income, dues and member counts">
+              <img src="assets/app_images/app-payments.jpg" width="540" height="1169" loading="lazy" decoding="async"
+                   alt="Profit Business App payments screen with collected, pending and overdue totals">
+            </div>
           </article>
           <article class="app app--member reveal">
             <div class="app__tag" data-i18n="apps.m.tag">ജിം അംഗങ്ങൾ</div>
@@ -428,6 +479,7 @@
             <label><span data-i18n="form.phone">ഫോൺ നമ്പർ</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9+ \-]{10,15}" placeholder="98xxxxxxxx"></label>
             <label><span data-i18n="form.city">സ്ഥലം</span><input name="city" autocomplete="address-level2" data-i18n-ph="form.cityPh" placeholder="ഉദാ: കൊച്ചി"></label>
           </div>
+          <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
           <button class="btn btn--gold btn--block" type="submit"><span data-i18n="form.submit">സൗജന്യ ഡെമോ ബുക്ക് ചെയ്യൂ</span><svg class="ic"><use href="#i-arrow"/></svg></button>
           <p class="form__note" id="formNote" data-i18n="form.note">നിങ്ങളുടെ വിവരങ്ങൾ സുരക്ഷിതമാണ്. ഞങ്ങൾ സ്പാം അയക്കില്ല.</p>
         </form>
