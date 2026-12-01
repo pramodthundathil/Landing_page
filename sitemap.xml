@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://profit.byteboot.in/</loc>
+    <loc>https://bfitweb.byteboot.in/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ml" href="https://profit.byteboot.in/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://profit.byteboot.in/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://profit.byteboot.in/?lang=hi"/>
-    <xhtml:link rel="alternate" hreflang="ta" href="https://profit.byteboot.in/?lang=ta"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://profit.byteboot.in/"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://bfitweb.byteboot.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bfitweb.byteboot.in/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bfitweb.byteboot.in/?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://bfitweb.byteboot.in/?lang=ta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bfitweb.byteboot.in/"/>
   </url>
-  <url><loc>https://profit.byteboot.in/?lang=en</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://profit.byteboot.in/?lang=hi</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://profit.byteboot.in/?lang=ta</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://profit.byteboot.in/privacy.html</loc><lastmod>2026-11-30</lastmod><priority>0.3</priority></url>
-  <url><loc>https://profit.byteboot.in/terms.html</loc><lastmod>2026-11-30</lastmod><priority>0.3</priority></url>
+  <url><loc>https://bfitweb.byteboot.in/?lang=en</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bfitweb.byteboot.in/?lang=hi</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bfitweb.byteboot.in/?lang=ta</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bfitweb.byteboot.in/privacy.html</loc><lastmod>2026-11-30</lastmod><priority>0.3</priority></url>
+  <url><loc>https://bfitweb.byteboot.in/terms.html</loc><lastmod>2026-11-30</lastmod><priority>0.3</priority></url>
 </urlset>

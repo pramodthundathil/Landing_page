@@ -11,12 +11,12 @@ Static, dependency-free marketing site. Malayalam by default, with English, Hind
 
 ## Before going live
 1. **Demo form:** posts to the B FIT Django app at `CONTACT.endpoint` in `js/main.js`
-   (default `https://profit.byteboot.in/website/demo-request/`). Each request is saved as a
+   (default `https://bfit.byteboot.in/website/demo-request/`). Each request is saved as a
    **website enquiry** (super admin console → Sales → Website enquiries), not a lead. From there an
    admin calls/WhatsApps the visitor and clicks **Convert to lead**, which creates the Gym CRM lead and
    sends it to ByteBoot Day. Requires the backend deployed with migration `gym_crm/0004_website_enquiry`.
    Optional: set `CONTACT.whatsapp` to also open a WhatsApp chat after a successful request.
-2. **Domain:** all canonical / hreflang / OG / sitemap URLs use `https://profit.byteboot.in/`. Find-and-replace if the site is hosted elsewhere.
+2. **Domain:** all canonical / hreflang / OG / sitemap URLs use `https://bfitweb.byteboot.in/`. Find-and-replace if the site is hosted elsewhere.
 
 ## Languages
 - URL: `?lang=en`, `?lang=hi`, `?lang=ta` (no param = Malayalam). Choice is remembered in localStorage.

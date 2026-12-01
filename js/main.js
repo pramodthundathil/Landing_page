@@ -8,7 +8,7 @@
   var CONTACT = {
     // B FIT Django app: saves each request as a lead in the super admin Gym CRM
     // (Sales → Gym CRM, source "Website"). Change the host if the backend moves.
-    endpoint: "https://profit.byteboot.in/website/demo-request/",
+    endpoint: "https://bfit.byteboot.in/website/demo-request/",
     whatsapp: ""    // optional, e.g. "919876543210": also opens a WhatsApp chat after a successful request
   };
   var LANGS = ["ml", "en", "hi", "ta"];
