@@ -106,6 +106,7 @@
       <symbol id="i-rupee" viewBox="0 0 24 24"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a5 5 0 0 0 0-10"/></symbol>
       <symbol id="i-finger" viewBox="0 0 24 24"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4M14 13.12c0 2.38 0 6.38-1 8.88M17.29 21.020c.12-.6.43-2.3.5-3.020M2 12a10 10 0 0 1 18-6M2 16h.01M21.8 16c.2-2 .131-5.354 0-6M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2M8.65 22c.21-.66.45-1.32.57-2M9 6.8a6 6 0 0 1 9 5.2v2"/></symbol>
       <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></symbol>
+      <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
       <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
       <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
       <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
@@ -138,6 +139,7 @@
 
       <nav class="nav__links" id="navLinks" aria-label="Main">
         <a href="#features" data-i18n="nav.features">ഫീച്ചറുകൾ</a>
+        <a href="#enrol" class="nav__wide" data-i18n="nav.enrol">ഓൺലൈൻ ജോയിൻ</a>
         <a href="#apps" data-i18n="nav.apps">ആപ്പുകൾ</a>
         <a href="#coaching" data-i18n="nav.coaching">കോച്ചിംഗ്</a>
         <a href="#how" data-i18n="nav.how">എങ്ങനെ</a>
@@ -283,6 +285,46 @@
       </div>
     </section>
 
+    <!-- ================= ONLINE ENROLMENT (QR join link) ================= -->
+    <section class="section" id="enrol">
+      <div class="wrap split split--rev">
+        <div class="split__copy reveal">
+          <span class="kicker" data-i18n="enrol.kicker">ഓൺലൈൻ എൻറോൾമെന്റ്</span>
+          <h2 data-i18n-html="enrol.title">ഒറ്റ സ്കാനിൽ<br><span class="gold">പുതിയ അംഗങ്ങൾ.</span></h2>
+          <p data-i18n="enrol.sub">ഓരോ ജിമ്മിനും സ്വന്തം QR കോഡും ജോയിൻ ലിങ്കും. പോസ്റ്റർ ഫ്രണ്ട് ഡെസ്കിൽ ഒട്ടിക്കൂ, അല്ലെങ്കിൽ WhatsApp-ലും ഇൻസ്റ്റഗ്രാമിലും ഷെയർ ചെയ്യൂ — രജിസ്ട്രേഷനുകൾ നേരിട്ട് നിങ്ങളുടെ CRM-ലേക്ക്.</p>
+          <ul class="mini">
+            <li><span class="mini__ic"><svg class="ic"><use href="#i-qr"/></svg></span><div><b data-i18n="enrol.e1t">സ്വന്തം QR & ലിങ്ക്</b><small data-i18n="enrol.e1d">നിങ്ങളുടെ ജിമ്മിന്റെ ലോഗോയോടെ</small></div></li>
+            <li><span class="mini__ic"><svg class="ic"><use href="#i-print"/></svg></span><div><b data-i18n="enrol.e2t">പ്രിന്റ് ചെയ്യാൻ റെഡി</b><small data-i18n="enrol.e2d">A4, A5 പോസ്റ്റർ അല്ലെങ്കിൽ 10 cm സ്റ്റിക്കർ</small></div></li>
+            <li><span class="mini__ic"><svg class="ic"><use href="#i-target"/></svg></span><div><b data-i18n="enrol.e3t">നേരിട്ട് CRM-ലേക്ക്</b><small data-i18n="enrol.e3d">ഓരോ രജിസ്ട്രേഷനും ഒരു ലീഡ്</small></div></li>
+            <li><span class="mini__ic"><svg class="ic"><use href="#i-card"/></svg></span><div><b data-i18n="enrol.e4t">അപ്രൂവ് ചെയ്ത് ഫീസ് വാങ്ങൂ</b><small data-i18n="enrol.e4d">പ്ലാൻ, EMI, പേയ്‌മെന്റ് ചേർക്കൂ</small></div></li>
+          </ul>
+        </div>
+        <div class="split__visual" aria-hidden="true">
+          <div class="enrol reveal">
+            <div class="enrol__poster">
+              <div class="enrol__gym"><span class="enrol__logo">P</span>Power House Fitness</div>
+              <span class="enrol__pill"><svg class="ic"><use href="#i-qr"/></svg><span data-i18n="mock.joinScan">സ്കാൻ ചെയ്ത് ജോയിൻ ചെയ്യൂ</span></span>
+              <div class="enrol__qr"><svg id="enrolQr" viewBox="0 0 25 25" shape-rendering="crispEdges"></svg></div>
+              <div class="enrol__by">Powered by <img src="assets/favicon.svg" alt="" width="13" height="13"><b>B FIT</b></div>
+            </div>
+            <div class="enrol__phone">
+              <div class="enrol__notch"></div>
+              <div class="enrol__phead"><span class="enrol__logo">P</span><b>Power House Fitness</b></div>
+              <div class="enrol__field"><small data-i18n="mock.fName">പേര്</small><span data-i18n="mock.enName">അർജുൻ മേനോൻ</span></div>
+              <div class="enrol__field"><small data-i18n="mock.fPhone">ഫോൺ</small><span>98765 43210</span></div>
+              <div class="enrol__field"><small data-i18n="mock.fGoal">ലക്ഷ്യം</small><span data-i18n="mock.goalVal">മസിൽ ഗെയിൻ</span></div>
+              <div class="enrol__btn" data-i18n="mock.enrolBtn">എൻറോൾ ചെയ്യൂ</div>
+            </div>
+            <div class="enrol__toast">
+              <span class="enrol__tic"><svg class="ic"><use href="#i-users"/></svg></span>
+              <div><b data-i18n="mock.newEnrol">പുതിയ ഓൺലൈൻ എൻറോൾമെന്റ്</b><small><span data-i18n="mock.enName">അർജുൻ മേനോൻ</span> · CRM</small></div>
+              <span class="enrol__ok"><svg class="ic"><use href="#i-check"/></svg><span data-i18n="mock.approve">അപ്രൂവ്</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= PRODUCT SCREENS (web console) ================= -->
     <section class="section" id="screens">
       <div class="wrap">
@@ -394,26 +436,19 @@
         <div class="split__visual reveal" aria-hidden="true">
           <div class="meal">
             <div class="meal__img">
-              <svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice">
-                <defs><radialGradient id="plate" cx="50%" cy="45%"><stop offset="0" stop-color="#2b2e35"/><stop offset="1" stop-color="#1b1d22"/></radialGradient></defs>
-                <rect width="200" height="120" fill="#16181c"/>
-                <ellipse cx="100" cy="62" rx="70" ry="44" fill="url(#plate)" stroke="#3a3d45"/>
-                <ellipse cx="80" cy="58" rx="26" ry="16" fill="#f5f1e6"/>
-                <circle cx="122" cy="50" r="14" fill="#ff8c00"/>
-                <circle cx="126" cy="72" r="10" fill="#4caf50"/>
-                <circle cx="110" cy="76" r="7" fill="#66bb6a"/>
-                <ellipse cx="88" cy="80" rx="14" ry="6" fill="#d4a24c"/>
-              </svg>
+              <img src="assets/meal-bowl.svg" alt="" width="400" height="240" loading="lazy" decoding="async">
+              <span class="meal__tag meal__tag--photo"><svg class="ic"><use href="#i-check"/></svg><span data-i18n="mock.photoLogged">ഫോട്ടോ ലോഗ് ചെയ്തു</span></span>
+              <span class="meal__tag meal__tag--kcal">520 kcal</span>
             </div>
             <div class="meal__body">
-              <div class="meal__row"><b data-i18n="mock.lunch">ഉച്ചഭക്ഷണം</b><span class="chip">1:15 PM</span></div>
+              <div class="meal__row"><div><b data-i18n="mock.lunch">ഉച്ചഭക്ഷണം</b><small class="meal__name" data-i18n="mock.mealName">ഗ്രിൽഡ് ചിക്കൻ, ചോറ്, ഗ്രീൻസ്</small></div><span class="chip">1:15 PM</span></div>
               <div class="macros">
-                <div><span>Protein</span><i style="--w:72%"></i></div>
-                <div><span>Carbs</span><i style="--w:48%"></i></div>
-                <div><span>Fat</span><i style="--w:28%"></i></div>
+                <div><span>Protein</span><i style="--w:72%"></i><b>42g</b></div>
+                <div><span>Carbs</span><i style="--w:48%"></i><b>55g</b></div>
+                <div><span>Fat</span><i style="--w:28%"></i><b>14g</b></div>
               </div>
               <div class="review">
-                <div class="review__who"><span class="avatar">R</span><b data-i18n="mock.trainer">ട്രെയിനർ രാഹുൽ</b>
+                <div class="review__who"><span class="avatar">R</span><b data-i18n="mock.trainer">ട്രെയിനർ രാഹുൽ</b><span class="rate" data-i18n="mock.great">മികച്ചത്</span>
                   <span class="stars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span>
                 </div>
                 <p class="typing" id="typing" data-i18n="mock.feedback">നല്ല പ്രോട്ടീൻ ബാലൻസ്! ചോറ് അൽപം കുറയ്ക്കാം 💪</p>
@@ -463,6 +498,7 @@
           <details class="reveal"><summary data-i18n="faq.q4">ഫീസ് റിമൈൻഡറുകൾ എങ്ങനെയാണ് അയക്കുന്നത്?</summary><p data-i18n="faq.a4">പുതുക്കൽ തീയതി അടുക്കുമ്പോൾ WhatsApp, ആപ്പ് നോട്ടിഫിക്കേഷനുകൾ വഴി അംഗങ്ങൾക്ക് സ്വയം റിമൈൻഡർ അയക്കാം.</p></details>
           <details class="reveal"><summary data-i18n="faq.q5">പഴയ അംഗങ്ങളുടെ ഡാറ്റ മാറ്റാൻ ബുദ്ധിമുട്ടാണോ?</summary><p data-i18n="faq.a5">ഇല്ല. നിങ്ങളുടെ നിലവിലെ അംഗങ്ങളുടെ ലിസ്റ്റും പ്ലാനുകളും സെറ്റ് ചെയ്യാൻ ഞങ്ങളുടെ ടീം സഹായിക്കും.</p></details>
           <details class="reveal"><summary data-i18n="faq.q6">എന്റെ ഡാറ്റ സുരക്ഷിതമാണോ?</summary><p data-i18n="faq.a6">എല്ലാ ഡാറ്റയും സുരക്ഷിത ക്ലൗഡ് സെർവറുകളിൽ സൂക്ഷിക്കുന്നു. സ്റ്റാഫിന് റോൾ അനുസരിച്ചുള്ള ആക്സസ് മാത്രം നൽകാം.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q7">പുതിയ അംഗങ്ങൾക്ക് ഓൺലൈനായി ജോയിൻ ചെയ്യാമോ?</summary><p data-i18n="faq.a7">ഉവ്വ്. ഓരോ ജിമ്മിനും സ്വന്തം QR കോഡും ജോയിൻ ലിങ്കും ലഭിക്കും. അംഗങ്ങൾ ഫോണിൽ വിവരങ്ങൾ നൽകുന്നു, നിങ്ങളുടെ സ്റ്റാഫ് CRM-ൽ നിന്ന് അപ്രൂവ് ചെയ്ത് പ്ലാൻ, EMI, പേയ്‌മെന്റ് എന്നിവ ചേർക്കുന്നു.</p></details>
         </div>
       </div>
     </section>
@@ -504,6 +540,7 @@
       </div>
       <nav class="foot__links" aria-label="Footer">
         <a href="#features" data-i18n="nav.features">ഫീച്ചറുകൾ</a>
+        <a href="#enrol" data-i18n="nav.enrol">ഓൺലൈൻ ജോയിൻ</a>
         <a href="#apps" data-i18n="nav.apps">ആപ്പുകൾ</a>
         <a href="#faq" data-i18n="nav.faq">ചോദ്യങ്ങൾ</a>
         <a href="#demo" data-i18n="nav.cta">സൗജന്യ ഡെമോ</a>

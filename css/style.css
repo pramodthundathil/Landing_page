@@ -300,6 +300,57 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .shots__cap { text-align: center; color: var(--muted); margin: 16px auto 0; max-width: 640px; }
 @keyframes shotIn { from { opacity: 0; transform: scale(.99); } to { opacity: 1; transform: none; } }
 
+/* online enrolment: QR poster + phone join form + CRM alert */
+.enrol { position: relative; max-width: 440px; height: 420px; margin: 0 auto; }
+.enrol__poster {
+  position: absolute; left: 0; top: 0; width: 232px; padding: 18px 16px 0; text-align: center; overflow: hidden;
+  background: #17150f; border: 1px solid var(--line-2); border-radius: 22px; box-shadow: var(--shadow); transform: rotate(-3deg);
+}
+.enrol__poster::before { content: ""; position: absolute; width: 180px; height: 180px; border-radius: 50%; background: var(--grad); opacity: .16; top: -110px; right: -70px; }
+.enrol__poster > * { position: relative; }
+.enrol__gym { display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; font-size: .92rem; line-height: 1.1; }
+.enrol__logo { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: #fff; color: #ff8c00; font-weight: 800; font-size: .9rem; flex: none; }
+.enrol__pill { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; padding: 5px 12px; border-radius: 999px; background: var(--grad); color: #17120a; font-weight: 800; font-size: .7rem; letter-spacing: .04em; }
+.enrol__pill .ic { width: 13px; height: 13px; }
+.enrol__qr { position: relative; width: 156px; margin: 12px auto 0; padding: 4px; border-radius: 16px; background: var(--grad); overflow: hidden; }
+.enrol__qr svg { display: block; width: 100%; height: auto; padding: 10px; background: #fff; border-radius: 12px; }
+.enrol__qr::after { content: ""; position: absolute; left: 8px; right: 8px; top: 10%; height: 3px; border-radius: 3px; background: var(--orange); box-shadow: 0 0 12px 2px rgba(255, 140, 0, .7); animation: enrolScan 2.6s ease-in-out infinite alternate; }
+@keyframes enrolScan { to { top: 88%; } }
+.enrol__by { display: flex; align-items: center; justify-content: center; gap: 5px; margin-top: 14px; padding: 8px 0 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: .66rem; }
+.enrol__by b { color: var(--text); }
+
+.enrol__phone {
+  position: absolute; right: 0; top: 54px; width: 208px; padding: 12px 12px 14px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 28px; box-shadow: var(--shadow);
+}
+.enrol__notch { width: 54px; height: 5px; margin: 0 auto 10px; border-radius: 4px; background: var(--surface-2); }
+.enrol__phead { display: flex; align-items: center; gap: 8px; margin: 0 -12px 10px; padding: 0 12px 10px; border-bottom: 2px solid var(--gold); font-size: .78rem; }
+.enrol__phead .enrol__logo { width: 22px; height: 22px; border-radius: 6px; font-size: .75rem; }
+.enrol__field { margin-bottom: 8px; padding: 6px 10px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; }
+.enrol__field small { display: block; font-size: .64rem; color: var(--muted); }
+.enrol__field span { display: block; font-size: .84rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.enrol__btn { margin-top: 10px; padding: 9px; border-radius: 12px; background: var(--grad); color: #17120a; font-weight: 800; font-size: .82rem; text-align: center; }
+
+.enrol__toast {
+  position: absolute; left: 12px; bottom: 0; width: min(310px, calc(100% - 24px)); display: flex; align-items: center; gap: 10px; padding: 10px 12px;
+  background: var(--surface-2); border: 1px solid var(--line-2); border-radius: 16px; box-shadow: var(--shadow);
+  opacity: 0; transform: translateY(14px); transition: opacity .5s ease 1s, transform .5s ease 1s;
+}
+.enrol.is-in .enrol__toast, .no-js .enrol__toast { opacity: 1; transform: none; }
+.enrol__toast > div { min-width: 0; flex: 1; }
+.enrol__toast b { display: block; font-size: .82rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.enrol__toast small { display: block; font-size: .72rem; color: var(--muted); }
+.enrol__tic { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: rgba(255, 215, 0, .1); color: var(--gold); flex: none; }
+.enrol__tic .ic { width: 17px; height: 17px; }
+.enrol__ok { display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border-radius: 999px; background: rgba(61, 220, 132, .14); color: var(--green); font-size: .72rem; font-weight: 700; flex: none; }
+.enrol__ok .ic { width: 13px; height: 13px; }
+@media (max-width: 400px) {
+  .enrol { height: 400px; }
+  .enrol__poster { width: 206px; }
+  .enrol__qr { width: 136px; }
+  .enrol__phone { width: 182px; top: 70px; }
+}
+
 /* coaching split */
 .split { display: grid; gap: 36px; align-items: center; }
 .split__copy p { color: var(--muted); margin: 14px 0 22px; font-size: 1.05rem; }
@@ -311,17 +362,25 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .mini small { display: block; color: var(--muted); font-size: .8rem; line-height: 1.35; }
 
 .meal { max-width: 380px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; box-shadow: var(--shadow); }
-.meal__img svg { width: 100%; height: 170px; }
+.meal__img { position: relative; }
+.meal__img img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; }
+.meal__tag { position: absolute; display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; font-size: .72rem; font-weight: 700; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.meal__tag--photo { left: 12px; bottom: 12px; background: rgba(18, 19, 22, .72); color: var(--text); border: 1px solid var(--line); }
+.meal__tag--photo .ic { width: 13px; height: 13px; color: var(--green); }
+.meal__tag--kcal { right: 12px; top: 12px; background: var(--grad); color: #17120a; }
+.meal__name { display: block; color: var(--muted); font-size: .8rem; margin-top: 2px; }
 .meal__body { padding: 16px; }
 .meal__row { display: flex; justify-content: space-between; align-items: center; }
 .chip { font-size: .75rem; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
 .macros { display: grid; gap: 8px; margin: 14px 0; }
-.macros div { display: grid; grid-template-columns: 64px 1fr; align-items: center; gap: 10px; font-size: .78rem; color: var(--muted); }
+.macros div { display: grid; grid-template-columns: 58px 1fr 34px; align-items: center; gap: 10px; font-size: .78rem; color: var(--muted); }
+.macros b { color: var(--text); font-size: .8rem; text-align: right; }
 .macros i { height: 8px; border-radius: 8px; background: var(--surface-2); position: relative; overflow: hidden; }
 .macros i::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 0; background: var(--grad); border-radius: 8px; transition: width 1.2s cubic-bezier(.2, .8, .2, 1); }
 .meal.is-in .macros i::after { width: var(--w); }
 .review { background: rgba(255, 215, 0, .06); border: 1px solid var(--line-2); border-radius: 14px; padding: 12px; }
 .review__who { display: flex; align-items: center; gap: 8px; font-size: .88rem; }
+.rate { font-size: .7rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: rgba(61, 220, 132, .14); color: var(--green); }
 .avatar { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--grad); color: #1a1200; font-weight: 800; font-size: .8rem; flex: none; }
 .stars { display: inline-flex; margin-left: auto; color: var(--gold); }
 .stars .ic { width: 14px; height: 14px; fill: var(--gold); stroke: none; }
@@ -453,6 +512,8 @@ html[lang="ta"] .hero h1 { font-size: clamp(1.9rem, 7.6vw, 3.5rem); }
   .grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .apps { grid-template-columns: 1fr 1fr; }
   .split { grid-template-columns: 1fr 1fr; gap: 56px; }
+  .split--rev .split__visual { order: -1; }
+  .nav__links a.nav__wide { display: none; } /* no room in the desktop bar (long Malayalam labels); kept in the mobile menu and footer */
   .steps { grid-template-columns: repeat(3, 1fr); }
   .cta__grid { grid-template-columns: 1fr 1fr; gap: 56px; }
   .section { padding: 100px 0; }

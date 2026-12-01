@@ -216,7 +216,7 @@
   function reserved(x, y) {
     return (x < 8 && y < 8) || (x > N - 9 && y < 8) || (x < 8 && y > N - 9);
   }
-  function drawQR() {
+  function qrPath() {
     var on = new Array(N * N).fill(0);
     finder(0, 0, on); finder(N - 7, 0, on); finder(0, N - 7, on);
     for (var y = 0; y < N; y++) for (var x = 0; x < N; x++) {
@@ -232,7 +232,10 @@
     }
     var d = "";
     for (var k = 0; k < on.length; k++) if (on[k]) d += "M" + (k % N) + " " + Math.floor(k / N) + "h1v1h-1z";
-    qr.innerHTML = '<path fill="#111" d="' + d + '"/>';
+    return d;
+  }
+  function drawQR() {
+    qr.innerHTML = '<path fill="#111" d="' + qrPath() + '"/>';
 
     // countdown bar
     qrBar.style.transition = "none";
@@ -320,6 +323,9 @@
   $("#year").textContent = new Date().getFullYear();
   applyLang(initialLang(), { skipUrl: !new URLSearchParams(location.search).get("lang") && initialLang() === DEFAULT_LANG });
   drawQR();
+  // Online enrolment section: a gym's printed join QR (static, unlike the rotating entry code)
+  var enrolQr = $("#enrolQr");
+  if (enrolQr) enrolQr.innerHTML = '<path fill="#17150F" d="' + qrPath() + '"/>';
   if (!reduceMotion) {
     setInterval(tick, 2800);
     setInterval(drawQR, QR_MS);
