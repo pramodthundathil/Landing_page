@@ -1,5 +1,5 @@
 /* =========================================================
-   Profit — translations
+   B FIT — translations
    Malayalam (default) DOM text is captured from index.html at
    runtime, so only non-DOM strings are listed under `ml`.
    Keys with HTML (hero.title etc.) are applied via innerHTML.
@@ -9,8 +9,8 @@ window.I18N = {
   ml: {
     _name: "മലയാളം",
     _locale: "ml_IN",
-    "meta.title": "Profit — ജിം മാനേജ്‌മെന്റ് സോഫ്റ്റ്‌വെയർ | അംഗങ്ങൾ, ഫീസ്, ബയോമെട്രിക് ആക്സസ് ഒരു ആപ്പിൽ",
-    "meta.desc": "Profit — ലോകമെമ്പാടുമുള്ള ജിമ്മുകൾക്കും ഫിറ്റ്നസ് സെന്ററുകൾക്കുമുള്ള സമ്പൂർണ്ണ ജിം മാനേജ്‌മെന്റ് ആപ്പ്. മെമ്പർഷിപ്പ്, ഫീസ് റിമൈൻഡർ, WhatsApp അലേർട്ടുകൾ, Hikvision ബയോമെട്രിക് ആക്സസ്, QR എൻട്രി, ലീഡ് CRM, ട്രെയിനർ കോച്ചിംഗ്, മൾട്ടി-ബ്രാഞ്ച് റിപ്പോർട്ടുകൾ.",
+    "meta.title": "B FIT — ജിം മാനേജ്‌മെന്റ് സോഫ്റ്റ്‌വെയർ | അംഗങ്ങൾ, ഫീസ്, ബയോമെട്രിക് ആക്സസ് ഒരു ആപ്പിൽ",
+    "meta.desc": "B FIT — ലോകമെമ്പാടുമുള്ള ജിമ്മുകൾക്കും ഫിറ്റ്നസ് സെന്ററുകൾക്കുമുള്ള സമ്പൂർണ്ണ ജിം മാനേജ്‌മെന്റ് ആപ്പ്. മെമ്പർഷിപ്പ്, ഫീസ് റിമൈൻഡർ, WhatsApp അലേർട്ടുകൾ, Hikvision ബയോമെട്രിക് ആക്സസ്, QR എൻട്രി, ലീഡ് CRM, ട്രെയിനർ കോച്ചിംഗ്, മൾട്ടി-ബ്രാഞ്ച് റിപ്പോർട്ടുകൾ.",
     marquee: ["ഫീസ് റിമൈൻഡർ", "ബയോമെട്രിക് ഹാജർ", "QR എൻട്രി", "WhatsApp അലേർട്ട്", "ലീഡ് CRM", "ഫുഡ് ലോഗ്", "മൾട്ടി-ബ്രാഞ്ച്", "ഓഫറുകൾ & കൂപ്പണുകൾ", "സ്റ്റാഫ് റോളുകൾ", "റിപ്പോർട്ടുകൾ"],
     feed: [
       ["i-finger", "അഖിൽ ചെക്ക്-ഇൻ ചെയ്തു", "ഇപ്പോൾ"],
@@ -23,15 +23,15 @@ window.I18N = {
     "form.err": "ദയവായി പേര്, ജിമ്മിന്റെ പേര്, ശരിയായ ഫോൺ നമ്പർ എന്നിവ നൽകൂ.",
     "form.fail": "ക്ഷമിക്കണം, അയക്കാൻ കഴിഞ്ഞില്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കൂ.",
     "form.rate": "ഒരുപാട് ശ്രമങ്ങൾ. കുറച്ച് കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കൂ.",
-    "form.msg": "ഹലോ Profit ടീം, എനിക്ക് ഒരു സൗജന്യ ഡെമോ വേണം."
+    "form.msg": "ഹലോ B FIT ടീം, എനിക്ക് ഒരു സൗജന്യ ഡെമോ വേണം."
   },
 
   /* ---------------- ENGLISH ---------------- */
   en: {
     _name: "English",
     _locale: "en_IN",
-    "meta.title": "Profit — Gym Management Software | Members, Fees & Biometric Access in One App",
-    "meta.desc": "Profit is all-in-one gym management software for gyms and fitness centres worldwide. Memberships, automatic fee reminders, WhatsApp alerts, Hikvision biometric access, QR entry, lead CRM, trainer coaching and multi-branch reports.",
+    "meta.title": "B FIT — Gym Management Software | Members, Fees & Biometric Access in One App",
+    "meta.desc": "B FIT is all-in-one gym management software for gyms and fitness centres worldwide. Memberships, automatic fee reminders, WhatsApp alerts, Hikvision biometric access, QR entry, lead CRM, trainer coaching and multi-branch reports.",
     marquee: ["Fee reminders", "Biometric attendance", "QR entry", "WhatsApp alerts", "Lead CRM", "Food logging", "Multi-branch", "Offers & coupons", "Staff roles", "Reports"],
     feed: [
       ["i-finger", "Akhil checked in", "now"],
@@ -44,7 +44,7 @@ window.I18N = {
     "form.err": "Please enter your name, gym name and a valid phone number.",
     "form.fail": "Sorry, we couldn't send that. Please check your connection and try again.",
     "form.rate": "Too many attempts. Please try again in a little while.",
-    "form.msg": "Hello Profit team, I would like a free demo.",
+    "form.msg": "Hello B FIT team, I would like a free demo.",
 
     "a11y.skip": "Skip to main content",
     "nav.features": "Features",
@@ -79,8 +79,8 @@ window.I18N = {
 
     "prob.kicker": "Sound familiar?",
     "prob.title": "Running a gym takes hard work.<br><span class=\"gold\">Managing it shouldn't.</span>",
-    "prob.before": "Without Profit",
-    "prob.after": "With Profit",
+    "prob.before": "Without B FIT",
+    "prob.after": "With B FIT",
     "prob.b1": "Due dates forgotten, payments missed",
     "prob.b2": "Accounts scattered across notebooks and Excel",
     "prob.b3": "Expired members still walk in",
@@ -130,14 +130,14 @@ window.I18N = {
     "apps.kicker": "Two apps, one experience",
     "apps.title": "Control for owners.<br><span class=\"gold\">Convenience for members.</span>",
     "apps.o.tag": "Gym owner & staff",
-    "apps.o.t": "Profit Business App",
+    "apps.o.t": "B FIT Business App",
     "apps.o.d": "Run your gym from anywhere — an office in your pocket.",
     "apps.o.l1": "Today's collection and check-ins at a glance",
     "apps.o.l2": "Add members and renew plans from your phone",
     "apps.o.l3": "Access-device settings",
     "apps.o.l4": "Configure offers, batches and staff",
     "apps.m.tag": "Gym members",
-    "apps.m.t": "Profit Member App",
+    "apps.m.t": "B FIT Member App",
     "apps.m.d": "Your gym's own app — members stay with you longer.",
     "apps.m.l1": "Gym entry with QR code",
     "apps.m.l2": "Plan, validity and payment history",
@@ -173,12 +173,12 @@ window.I18N = {
 
     "faq.kicker": "Questions",
     "faq.title": "Frequently asked questions",
-    "faq.q1": "What kind of gyms is Profit for?",
-    "faq.a1": "From small local gyms to multi-branch fitness chains — CrossFit, yoga, dance and martial arts studios can use Profit too.",
+    "faq.q1": "What kind of gyms is B FIT for?",
+    "faq.a1": "From small local gyms to multi-branch fitness chains — CrossFit, yoga, dance and martial arts studios can use B FIT too.",
     "faq.q2": "Can it connect to a biometric machine?",
-    "faq.a2": "Yes. Profit works directly with Hikvision access-control devices. Entry is blocked automatically when a membership expires.",
+    "faq.a2": "Yes. B FIT works directly with Hikvision access-control devices. Entry is blocked automatically when a membership expires.",
     "faq.q3": "Is there a separate app for members?",
-    "faq.a3": "Yes. Members get the Profit Member App for QR entry, payment history, food logging, trainer instructions and the community feed.",
+    "faq.a3": "Yes. Members get the B FIT Member App for QR entry, payment history, food logging, trainer instructions and the community feed.",
     "faq.q4": "How are fee reminders sent?",
     "faq.a4": "As the renewal date approaches, reminders go out automatically via WhatsApp and app notifications.",
     "faq.q5": "Is it hard to move my existing member data?",
@@ -213,8 +213,8 @@ window.I18N = {
   hi: {
     _name: "हिन्दी",
     _locale: "hi_IN",
-    "meta.title": "Profit — जिम मैनेजमेंट सॉफ्टवेयर | मेंबर, फीस और बायोमेट्रिक एक्सेस एक ऐप में",
-    "meta.desc": "Profit दुनिया भर के जिम और फ़िटनेस सेंटर के लिए संपूर्ण जिम मैनेजमेंट सॉफ्टवेयर है। मेंबरशिप, ऑटोमैटिक फीस रिमाइंडर, WhatsApp अलर्ट, Hikvision बायोमेट्रिक एक्सेस, QR एंट्री, लीड CRM, ट्रेनर कोचिंग और मल्टी-ब्रांच रिपोर्ट।",
+    "meta.title": "B FIT — जिम मैनेजमेंट सॉफ्टवेयर | मेंबर, फीस और बायोमेट्रिक एक्सेस एक ऐप में",
+    "meta.desc": "B FIT दुनिया भर के जिम और फ़िटनेस सेंटर के लिए संपूर्ण जिम मैनेजमेंट सॉफ्टवेयर है। मेंबरशिप, ऑटोमैटिक फीस रिमाइंडर, WhatsApp अलर्ट, Hikvision बायोमेट्रिक एक्सेस, QR एंट्री, लीड CRM, ट्रेनर कोचिंग और मल्टी-ब्रांच रिपोर्ट।",
     marquee: ["फीस रिमाइंडर", "बायोमेट्रिक हाज़िरी", "QR एंट्री", "WhatsApp अलर्ट", "लीड CRM", "फूड लॉग", "मल्टी-ब्रांच", "ऑफर और कूपन", "स्टाफ रोल", "रिपोर्ट"],
     feed: [
       ["i-finger", "अखिल ने चेक-इन किया", "अभी"],
@@ -227,7 +227,7 @@ window.I18N = {
     "form.err": "कृपया अपना नाम, जिम का नाम और सही फ़ोन नंबर दर्ज करें।",
     "form.fail": "माफ़ कीजिए, भेजा नहीं जा सका। इंटरनेट जाँचकर फिर से कोशिश करें।",
     "form.rate": "बहुत ज़्यादा कोशिशें। कुछ देर बाद फिर से कोशिश करें।",
-    "form.msg": "नमस्ते Profit टीम, मुझे एक फ्री डेमो चाहिए।",
+    "form.msg": "नमस्ते B FIT टीम, मुझे एक फ्री डेमो चाहिए।",
 
     "a11y.skip": "मुख्य सामग्री पर जाएँ",
     "nav.features": "फीचर्स",
@@ -262,8 +262,8 @@ window.I18N = {
 
     "prob.kicker": "जाना-पहचाना लगता है?",
     "prob.title": "जिम चलाने में मेहनत लगती है।<br><span class=\"gold\">मैनेज करने में नहीं।</span>",
-    "prob.before": "Profit के बिना",
-    "prob.after": "Profit के साथ",
+    "prob.before": "B FIT के बिना",
+    "prob.after": "B FIT के साथ",
     "prob.b1": "फीस की तारीख भूल गए, पैसा अटक गया",
     "prob.b2": "नोटबुक और Excel में बिखरा हिसाब",
     "prob.b3": "एक्सपायर्ड मेंबर भी जिम में आ जाते हैं",
@@ -313,14 +313,14 @@ window.I18N = {
     "apps.kicker": "दो ऐप, एक अनुभव",
     "apps.title": "मालिक के लिए कंट्रोल।<br><span class=\"gold\">मेंबर के लिए सुविधा।</span>",
     "apps.o.tag": "जिम मालिक और स्टाफ",
-    "apps.o.t": "Profit बिज़नेस ऐप",
+    "apps.o.t": "B FIT बिज़नेस ऐप",
     "apps.o.d": "कहीं से भी अपना जिम चलाएँ — जेब में ऑफ़िस।",
     "apps.o.l1": "आज का कलेक्शन और चेक-इन एक नज़र में",
     "apps.o.l2": "फ़ोन से मेंबर जोड़ें, प्लान रिन्यू करें",
     "apps.o.l3": "एक्सेस डिवाइस सेटिंग्स",
     "apps.o.l4": "ऑफर, बैच और स्टाफ कॉन्फ़िगर करें",
     "apps.m.tag": "जिम मेंबर",
-    "apps.m.t": "Profit मेंबर ऐप",
+    "apps.m.t": "B FIT मेंबर ऐप",
     "apps.m.d": "आपके जिम का अपना ऐप — मेंबर लंबे समय तक जुड़े रहते हैं।",
     "apps.m.l1": "QR कोड से जिम एंट्री",
     "apps.m.l2": "प्लान, वैलिडिटी और पेमेंट हिस्ट्री",
@@ -356,12 +356,12 @@ window.I18N = {
 
     "faq.kicker": "सवाल",
     "faq.title": "अक्सर पूछे जाने वाले सवाल",
-    "faq.q1": "Profit किस तरह के जिम के लिए है?",
-    "faq.a1": "छोटे लोकल जिम से लेकर कई ब्रांच वाली फिटनेस चेन तक — CrossFit, योग, डांस और मार्शल आर्ट्स स्टूडियो भी Profit इस्तेमाल कर सकते हैं।",
+    "faq.q1": "B FIT किस तरह के जिम के लिए है?",
+    "faq.a1": "छोटे लोकल जिम से लेकर कई ब्रांच वाली फिटनेस चेन तक — CrossFit, योग, डांस और मार्शल आर्ट्स स्टूडियो भी B FIT इस्तेमाल कर सकते हैं।",
     "faq.q2": "क्या यह बायोमेट्रिक मशीन से जुड़ सकता है?",
-    "faq.a2": "हाँ। Profit, Hikvision एक्सेस कंट्रोल डिवाइस के साथ सीधे काम करता है। मेंबरशिप खत्म होने पर एंट्री अपने आप बंद हो जाती है।",
+    "faq.a2": "हाँ। B FIT, Hikvision एक्सेस कंट्रोल डिवाइस के साथ सीधे काम करता है। मेंबरशिप खत्म होने पर एंट्री अपने आप बंद हो जाती है।",
     "faq.q3": "क्या मेंबर के लिए अलग ऐप है?",
-    "faq.a3": "हाँ। मेंबर को QR एंट्री, पेमेंट हिस्ट्री, फूड लॉग, ट्रेनर निर्देश और कम्युनिटी फ़ीड के लिए Profit मेंबर ऐप मिलता है।",
+    "faq.a3": "हाँ। मेंबर को QR एंट्री, पेमेंट हिस्ट्री, फूड लॉग, ट्रेनर निर्देश और कम्युनिटी फ़ीड के लिए B FIT मेंबर ऐप मिलता है।",
     "faq.q4": "फीस रिमाइंडर कैसे भेजे जाते हैं?",
     "faq.a4": "रिन्यूअल की तारीख नज़दीक आने पर WhatsApp और ऐप नोटिफ़िकेशन से अपने आप रिमाइंडर जाते हैं।",
     "faq.q5": "क्या पुराने मेंबर का डेटा लाना मुश्किल है?",
@@ -396,8 +396,8 @@ window.I18N = {
   ta: {
     _name: "தமிழ்",
     _locale: "ta_IN",
-    "meta.title": "Profit — ஜிம் மேலாண்மை மென்பொருள் | உறுப்பினர்கள், கட்டணம், பயோமெட்ரிக் அணுகல் ஒரே ஆப்பில்",
-    "meta.desc": "Profit — உலகெங்கும் உள்ள ஜிம்கள் மற்றும் ஃபிட்னஸ் மையங்களுக்கான முழுமையான ஜிம் மேலாண்மை மென்பொருள். உறுப்பினர் சேர்க்கை, தானியங்கி கட்டண நினைவூட்டல், WhatsApp அலர்ட், Hikvision பயோமெட்ரிக் அணுகல், QR நுழைவு, லீட் CRM, பயிற்சியாளர் கோச்சிங், பல கிளை அறிக்கைகள்.",
+    "meta.title": "B FIT — ஜிம் மேலாண்மை மென்பொருள் | உறுப்பினர்கள், கட்டணம், பயோமெட்ரிக் அணுகல் ஒரே ஆப்பில்",
+    "meta.desc": "B FIT — உலகெங்கும் உள்ள ஜிம்கள் மற்றும் ஃபிட்னஸ் மையங்களுக்கான முழுமையான ஜிம் மேலாண்மை மென்பொருள். உறுப்பினர் சேர்க்கை, தானியங்கி கட்டண நினைவூட்டல், WhatsApp அலர்ட், Hikvision பயோமெட்ரிக் அணுகல், QR நுழைவு, லீட் CRM, பயிற்சியாளர் கோச்சிங், பல கிளை அறிக்கைகள்.",
     marquee: ["கட்டண நினைவூட்டல்", "பயோமெட்ரிக் வருகை", "QR நுழைவு", "WhatsApp அலர்ட்", "லீட் CRM", "உணவு பதிவு", "பல கிளைகள்", "ஆஃபர்கள் & கூப்பன்கள்", "ஊழியர் பொறுப்புகள்", "அறிக்கைகள்"],
     feed: [
       ["i-finger", "அகில் செக்-இன் செய்தார்", "இப்போது"],
@@ -410,7 +410,7 @@ window.I18N = {
     "form.err": "உங்கள் பெயர், ஜிம் பெயர் மற்றும் சரியான தொலைபேசி எண்ணை உள்ளிடவும்.",
     "form.fail": "மன்னிக்கவும், அனுப்ப முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
     "form.rate": "அதிக முயற்சிகள். சிறிது நேரம் கழித்து மீண்டும் முயற்சிக்கவும்.",
-    "form.msg": "வணக்கம் Profit குழு, எனக்கு ஒரு இலவச டெமோ வேண்டும்.",
+    "form.msg": "வணக்கம் B FIT குழு, எனக்கு ஒரு இலவச டெமோ வேண்டும்.",
 
     "a11y.skip": "முதன்மை உள்ளடக்கத்திற்குச் செல்ல",
     "nav.features": "அம்சங்கள்",
@@ -445,8 +445,8 @@ window.I18N = {
 
     "prob.kicker": "இது பழக்கமானதா?",
     "prob.title": "ஜிம் நடத்த உழைப்பு தேவை.<br><span class=\"gold\">நிர்வகிக்க அல்ல.</span>",
-    "prob.before": "Profit இல்லாமல்",
-    "prob.after": "Profit உடன்",
+    "prob.before": "B FIT இல்லாமல்",
+    "prob.after": "B FIT உடன்",
     "prob.b1": "கட்டண தேதி மறந்து, பணம் தவறுகிறது",
     "prob.b2": "நோட்டுப் புத்தகத்திலும் Excel-லிலும் சிதறிய கணக்குகள்",
     "prob.b3": "காலாவதியான உறுப்பினர்களும் உள்ளே வருகிறார்கள்",
@@ -496,14 +496,14 @@ window.I18N = {
     "apps.kicker": "இரண்டு ஆப்கள், ஒரே அனுபவம்",
     "apps.title": "உரிமையாளருக்குக் கட்டுப்பாடு.<br><span class=\"gold\">உறுப்பினருக்கு வசதி.</span>",
     "apps.o.tag": "ஜிம் உரிமையாளர் & ஊழியர்",
-    "apps.o.t": "Profit பிசினஸ் ஆப்",
+    "apps.o.t": "B FIT பிசினஸ் ஆப்",
     "apps.o.d": "எங்கிருந்தும் உங்கள் ஜிம்மை நடத்துங்கள் — பாக்கெட்டில் ஒரு அலுவலகம்.",
     "apps.o.l1": "இன்றைய வசூல், செக்-இன் ஒரே பார்வையில்",
     "apps.o.l2": "மொபைலில் உறுப்பினர் சேர்த்து, திட்டம் புதுப்பிக்கலாம்",
     "apps.o.l3": "அணுகல் சாதன அமைப்புகள்",
     "apps.o.l4": "ஆஃபர்கள், பேட்ச்கள், ஊழியர்கள் — அனைத்தையும் அமைக்கலாம்",
     "apps.m.tag": "ஜிம் உறுப்பினர்கள்",
-    "apps.m.t": "Profit உறுப்பினர் ஆப்",
+    "apps.m.t": "B FIT உறுப்பினர் ஆப்",
     "apps.m.d": "உங்கள் ஜிம்மின் சொந்த ஆப் — உறுப்பினர்கள் நீண்ட காலம் தொடர்வார்கள்.",
     "apps.m.l1": "QR கோட் மூலம் ஜிம் நுழைவு",
     "apps.m.l2": "திட்டம், செல்லுபடி, கட்டண வரலாறு",
@@ -539,12 +539,12 @@ window.I18N = {
 
     "faq.kicker": "கேள்விகள்",
     "faq.title": "அடிக்கடி கேட்கப்படும் கேள்விகள்",
-    "faq.q1": "Profit எந்த வகை ஜிம்களுக்குப் பொருந்தும்?",
+    "faq.q1": "B FIT எந்த வகை ஜிம்களுக்குப் பொருந்தும்?",
     "faq.a1": "சிறிய உள்ளூர் ஜிம்கள் முதல் பல கிளைகள் கொண்ட ஃபிட்னஸ் சங்கிலிகள் வரை — CrossFit, யோகா, நடனம், தற்காப்புக் கலை ஸ்டுடியோக்களும் பயன்படுத்தலாம்.",
     "faq.q2": "பயோமெட்ரிக் இயந்திரத்துடன் இணைக்க முடியுமா?",
-    "faq.a2": "ஆம். Profit, Hikvision அணுகல் கட்டுப்பாட்டு சாதனங்களுடன் நேரடியாக வேலை செய்கிறது. உறுப்பினர் காலம் முடிந்தால் நுழைவு தானாகத் தடுக்கப்படும்.",
+    "faq.a2": "ஆம். B FIT, Hikvision அணுகல் கட்டுப்பாட்டு சாதனங்களுடன் நேரடியாக வேலை செய்கிறது. உறுப்பினர் காலம் முடிந்தால் நுழைவு தானாகத் தடுக்கப்படும்.",
     "faq.q3": "உறுப்பினர்களுக்குத் தனி ஆப் உள்ளதா?",
-    "faq.a3": "ஆம். QR நுழைவு, கட்டண வரலாறு, உணவு பதிவு, பயிற்சியாளர் வழிகாட்டுதல், சமூக ஃபீட் ஆகியவற்றுக்கு Profit உறுப்பினர் ஆப் கிடைக்கும்.",
+    "faq.a3": "ஆம். QR நுழைவு, கட்டண வரலாறு, உணவு பதிவு, பயிற்சியாளர் வழிகாட்டுதல், சமூக ஃபீட் ஆகியவற்றுக்கு B FIT உறுப்பினர் ஆப் கிடைக்கும்.",
     "faq.q4": "கட்டண நினைவூட்டல்கள் எப்படி அனுப்பப்படுகின்றன?",
     "faq.a4": "புதுப்பிக்கும் தேதி நெருங்கும்போது WhatsApp மற்றும் ஆப் அறிவிப்புகள் மூலம் தானாக நினைவூட்டல் செல்லும்.",
     "faq.q5": "பழைய உறுப்பினர் தரவை மாற்றுவது கடினமா?",

@@ -1,12 +1,20 @@
 {
-  "name": "Profit — Gym Management",
-  "short_name": "Profit",
+  "name": "B FIT — Gym Management",
+  "short_name": "B FIT",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#121316",
-  "theme_color": "#121316",
+  "background_color": "#17150F",
+  "theme_color": "#17150F",
   "icons": [
-    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
-    { "src": "assets/logo.png", "sizes": "256x256", "type": "image/png" }
+    {
+      "src": "assets/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }

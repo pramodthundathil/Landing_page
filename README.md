@@ -1,4 +1,4 @@
-# Profit — Landing page
+# B FIT — Landing page
 
 Static, dependency-free marketing site. Malayalam by default, with English, Hindi and Tamil switching.
 
@@ -10,7 +10,7 @@ Static, dependency-free marketing site. Malayalam by default, with English, Hind
 - `robots.txt`, `sitemap.xml`, `site.webmanifest`, `assets/`
 
 ## Before going live
-1. **Demo form:** posts to the Profit Django app at `CONTACT.endpoint` in `js/main.js`
+1. **Demo form:** posts to the B FIT Django app at `CONTACT.endpoint` in `js/main.js`
    (default `https://profit.byteboot.in/website/demo-request/`). Each request is saved as a
    **website enquiry** (super admin console → Sales → Website enquiries), not a lead. From there an
    admin calls/WhatsApps the visitor and clicks **Convert to lead**, which creates the Gym CRM lead and

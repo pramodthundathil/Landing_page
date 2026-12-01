@@ -1,12 +1,12 @@
 /* =========================================================
-   Profit — landing page behaviour
+   B FIT — landing page behaviour
    ========================================================= */
 (function () {
   "use strict";
 
   /* ---------- CONFIG: fill these in before going live ---------- */
   var CONTACT = {
-    // Profit Django app: saves each request as a lead in the super admin Gym CRM
+    // B FIT Django app: saves each request as a lead in the super admin Gym CRM
     // (Sales → Gym CRM, source "Website"). Change the host if the backend moves.
     endpoint: "https://profit.byteboot.in/website/demo-request/",
     whatsapp: ""    // optional, e.g. "919876543210": also opens a WhatsApp chat after a successful request
